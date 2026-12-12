@@ -1,0 +1,17 @@
+{
+ "formato": 1,
+ "regiao": "BR-SP",
+ "versao": 2026121202,
+ "janela_dias": 90,
+ "dados_ate": {
+  "ssp_sp": "2026-10-31"
+ },
+ "gerado_em": "2026-12-12T02:33:07+00:00",
+ "completo": "completo-2026121202.json.gz",
+ "tamanho_completo": 20691,
+ "celulas": 1290,
+ "deltas": {
+  "2026120802": "delta-2026120802-2026121202.json.gz",
+  "2026121000": "delta-2026121000-2026121202.json.gz"
+ }
+}

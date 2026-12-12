@@ -1,0 +1,14 @@
+{
+ "formato": 1,
+ "regiao": "BR-ES",
+ "versao": 2026120804,
+ "janela_dias": 90,
+ "dados_ate": {
+  "sesp_es": "2025-12-31"
+ },
+ "gerado_em": "2026-12-08T04:16:23+00:00",
+ "completo": "completo-2026120804.json.gz",
+ "tamanho_completo": 2545,
+ "celulas": 178,
+ "deltas": {}
+}

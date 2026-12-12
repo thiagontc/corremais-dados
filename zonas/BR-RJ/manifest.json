@@ -1,0 +1,18 @@
+{
+ "formato": 1,
+ "regiao": "BR-RJ",
+ "versao": 2026121202,
+ "janela_dias": 90,
+ "dados_ate": {
+  "isp_rj": "2026-10-15"
+ },
+ "gerado_em": "2026-12-12T02:33:07+00:00",
+ "completo": "completo-2026121202.json.gz",
+ "tamanho_completo": 7008,
+ "celulas": 725,
+ "deltas": {
+  "2026120802": "delta-2026120802-2026121202.json.gz",
+  "2026120804": "delta-2026120804-2026121202.json.gz",
+  "2026121000": "delta-2026121000-2026121202.json.gz"
+ }
+}
