@@ -1,0 +1,16 @@
+{
+ "formato": 1,
+ "regiao": "BR-MG",
+ "versao": 2027010221,
+ "janela_dias": 90,
+ "dados_ate": {
+  "sejusp_mg": "2026-11-30"
+ },
+ "gerado_em": "2027-01-02T21:28:41+00:00",
+ "completo": "completo-2027010221.json.gz",
+ "tamanho_completo": 5678,
+ "celulas": 519,
+ "deltas": {
+  "2026120804": "delta-2026120804-2027010221.json.gz"
+ }
+}
